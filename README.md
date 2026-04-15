@@ -35,8 +35,8 @@ A full-stack todo application with a Flask REST API backend and a modern vanilla
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
-cd todo-app
+git clone https://github.com/YOUR_USERNAME/bob-todo-app.git
+cd bob-todo-app
 ```
 
 ### 2. Start the Backend
